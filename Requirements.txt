@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+sklearn==0.0
+scikit-learn
+nltk
+tinydb
+streamlit
+
+
+# python 3.10.9
